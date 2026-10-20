@@ -1,4 +1,3 @@
-
 import numpy as np
 from src.radar_measurements import Radar
 

@@ -11,8 +11,8 @@ class AircraftTracker:
         estimates.append(initial_estimation)
         
         for measure in measurements[1:]:
-            prediction = self.kalman_filter.predict()
-            update = self.kalman_filter.update(measure)
+            self.kalman_filter.predict()
+            self.kalman_filter.update(measure)
             estimates.append(self.kalman_filter.x_est.copy())
             
         final_estimates = np.array(estimates)
